@@ -5,6 +5,7 @@ import {
   Instagram,
   Mail,
   Menu,
+  Phone,
   Play,
   Plus,
   X,
@@ -283,6 +284,7 @@ export default function Home() {
         <p className="contact-help">Send your brand, the content you need and your preferred timeline. Let’s shape the brief together.</p>
         <div className="contact-details">
           <a href={profile.emailHref}>{profile.email}</a>
+          <a href={`tel:${profile.phone.replace(/\s/g, "")}`}><Phone size={14} /> {profile.phone}</a>
           <a href={profile.instagram} target="_blank" rel="noreferrer"><Instagram size={14} /> {profile.instagramHandle}</a>
           <span>Dubai, UAE</span>
         </div>

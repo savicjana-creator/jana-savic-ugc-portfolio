@@ -66,6 +66,7 @@ export const profile = {
   name: "Jana Savić",
   role: "UGC Creator / Dubai",
   email: "savic.jana@gmail.com",
+  phone: "+971 52 195 7499",
   emailHref: "mailto:savic.jana@gmail.com?subject=UGC%20collaboration%20with%20Jana%20Savi%C4%87&body=Hi%20Jana%2C%0A%0AI%27d%20love%20to%20discuss%20a%20UGC%20collaboration.%0A%0ABrand%3A%0AProject%20type%3A%0ADeliverables%3A%0ATimeline%3A%0A%0ABest%2C",
   instagram: "https://www.instagram.com/jana.ugc.dxb/",
   instagramHandle: "@jana.ugc.dxb",
